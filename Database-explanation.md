@@ -1,5 +1,5 @@
 # How to interpret the database
-This is a commentary given in https://www.kaggle.com/c/ieee-fraud-detection/overview which is the source of the database by user _Tudor Lapusan_.
+This is a commentary given in https://www.kaggle.com/c/ieee-fraud-detection/overview which is the database source and is authored by user _Tudor Lapusan_.
 
 ## **Transaction table**
 
